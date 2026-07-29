@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">咖啡機</string>
+    <string name="app_title">咖啡機模擬器</string>
+    <string name="machine_status_title">咖啡機狀態</string>
+    <string name="status_water">水：%1$d ml</string>
+    <string name="status_milk">牛奶：%1$d ml</string>
+    <string name="status_beans">咖啡豆：%1$d g</string>
+    <string name="status_cups">紙杯：%1$d 個</string>
+    <string name="status_cash">現金：$%1$d</string>
+
+    <string name="btn_fill">補充原料</string>
+    <string name="btn_take_money">取錢</string>
+    <string name="select_coffee_title">選擇您的咖啡</string>
+
+    <string name="coffee_espresso">意式濃縮 ($4)</string>
+    <string name="coffee_latte">拿鐵 ($7)</string>
+    <string name="coffee_cappuccino">卡布奇諾 ($6)</string>
+
+    <string name="dialog_fill_title">補充原料</string>
+    <string name="label_water">水 (ml)</string>
+    <string name="label_milk">牛奶 (ml)</string>
+    <string name="label_beans">咖啡豆 (g)</string>
+    <string name="label_cups">紙杯數量</string>
+    <string name="btn_confirm">確認</string>
+    <string name="btn_cancel">Cancel</string> <!-- 港澳地区有时习惯保留部分通用英文按钮，或使用「取消」 -->
+
+    <!-- Snackbar 提示訊息 -->
+    <string name="msg_err_not_enough_water">抱歉，水份不足！</string>
+    <string name="msg_err_not_enough_milk">抱歉，牛奶不足！</string>
+    <string name="msg_err_not_enough_beans">抱歉，咖啡豆不足！</string>
+    <string name="msg_err_not_enough_cups">抱歉，紙杯不足！</string>
+    <string name="msg_err_no_money">沒有可提取的現金！</string>
+
+    <string name="msg_coffee_success">原料充足，正在為您製作咖啡！</string>
+    <string name="msg_supplies_success">原料補充成功！</string>
+    <string name="msg_take_money_success">已為您取出 $%1$d 現金！</string>
+</resources>

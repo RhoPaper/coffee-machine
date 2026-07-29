@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Coffee Machine</string>
+    <string name="app_title">Coffee Machine</string>
+    <string name="machine_status_title">Machine Status</string>
+    <string name="status_water">Water: %1$d ml</string>
+    <string name="status_milk">Milk: %1$d ml</string>
+    <string name="status_beans">Beans: %1$d g</string>
+    <string name="status_cups">Cups: %1$d</string>
+    <string name="status_cash">Cash: $%1$d</string>
+
+    <string name="btn_fill">Fill</string>
+    <string name="btn_take_money">Take Money</string>
+    <string name="select_coffee_title">Select Your Coffee</string>
+
+    <string name="coffee_espresso">Espresso ($4)</string>
+    <string name="coffee_latte">Latte ($7)</string>
+    <string name="coffee_cappuccino">Cappuccino ($6)</string>
+
+    <string name="dialog_fill_title">Fill Supplies</string>
+    <string name="label_water">Water (ml)</string>
+    <string name="label_milk">Milk (ml)</string>
+    <string name="label_beans">Beans (g)</string>
+    <string name="label_cups">Cups</string>
+    <string name="btn_confirm">Confirm</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Snackbar messages -->
+    <string name="msg_err_not_enough_water">Sorry, not enough water!</string>
+    <string name="msg_err_not_enough_milk">Sorry, not enough milk!</string>
+    <string name="msg_err_not_enough_beans">Sorry, not enough coffee beans!</string>
+    <string name="msg_err_not_enough_cups">Sorry, not enough disposable cups!</string>
+    <string name="msg_err_no_money">There is no money to take!</string>
+
+    <string name="msg_coffee_success">I have enough resources, making you a coffee!</string>
+    <string name="msg_supplies_success">Supplies successfully replenished!</string>
+    <string name="msg_take_money_success">I gave you $%1$d</string>
+</resources>

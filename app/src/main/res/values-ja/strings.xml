@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">コーヒーマシン</string>
+    <string name="app_title">コーヒーマシン</string>
+    <string name="machine_status_title">マシン状態</string>
+    <string name="status_water">水: %1$d ml</string>
+    <string name="status_milk">ミルク: %1$d ml</string>
+    <string name="status_beans">コーヒー豆: %1$d g</string>
+    <string name="status_cups">カップ: %1$d 個</string>
+    <string name="status_cash">売上金: $%1$d</string>
+
+    <string name="btn_fill">材料を補充</string>
+    <string name="btn_take_money">売上金回収</string>
+    <string name="select_coffee_title">コーヒーを選択</string>
+
+    <string name="coffee_espresso">エスプレッソ ($4)</string>
+    <string name="coffee_latte">カフェラテ ($7)</string>
+    <string name="coffee_cappuccino">カプチーノ ($6)</string>
+
+    <string name="dialog_fill_title">材料補充</string>
+    <string name="label_water">水 (ml)</string>
+    <string name="label_milk">ミルク (ml)</string>
+    <string name="label_beans">コーヒー豆 (g)</string>
+    <string name="label_cups">カップ数</string>
+    <string name="btn_confirm">確認</string>
+    <string name="btn_cancel">キャンセル</string>
+
+    <!-- Snackbar メッセージ -->
+    <string name="msg_err_not_enough_water">申し訳ありません、水が不足しています！</string>
+    <string name="msg_err_not_enough_milk">申し訳ありません、ミルクが不足しています！</string>
+    <string name="msg_err_not_enough_beans">申し訳ありません、コーヒー豆が不足しています！</string>
+    <string name="msg_err_not_enough_cups">申し訳ありません、カップが不足しています！</string>
+    <string name="msg_err_no_money">回収できる売上金がありません！</string>
+
+    <string name="msg_coffee_success">材料が揃いました。コーヒーを淹れています！</string>
+    <string name="msg_supplies_success">材料の補充が完了しました！</string>
+    <string name="msg_take_money_success">売上金 $%1$d を回収しました！</string>
+</resources>
